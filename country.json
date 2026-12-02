@@ -1,0 +1,1085 @@
+{
+  "name": "Djibouti",
+  "slug": "djibouti",
+  "iso2": "DJ",
+  "accent": "#6AB2E7",
+  "capital": "Djibouti",
+  "officialName": "République de Djibouti",
+  "tagline": "Djibouti-ville and the five regions, under President Guelleh and Prime Minister Mohamed.",
+  "population": "About 1.1 million",
+  "departmentsOnline": 19,
+  "languages": [
+    "French",
+    "Arabic",
+    "Somali",
+    "Afar"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Guelleh and Mohamed's ministries, in French with English names.",
+    "Region, district and commune, including Obock and Tadjourah.",
+    "The port, ONEAD water and the education ministry stay separate."
+  ],
+  "priorityServices": [
+    "justice",
+    "affaires-etrangeres",
+    "finances",
+    "education",
+    "sante",
+    "interieur"
+  ],
+  "nationalFocus": "Keep school files with Éducation nationale and clinic files with the health ministry in Djibouti-ville and the regions.",
+  "geo": {
+    "levels": [
+      "Région",
+      "District",
+      "Commune ou localité"
+    ],
+    "regions": [
+      {
+        "name": "Djibouti",
+        "districts": [
+          {
+            "name": "Boulaos",
+            "areas": [
+              "Héron",
+              "Quartier 1",
+              "Quartier 7"
+            ]
+          },
+          {
+            "name": "Ras Dika",
+            "areas": [
+              "République",
+              "Stade"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ali Sabieh",
+        "districts": [
+          {
+            "name": "Ali Sabieh",
+            "areas": [
+              "Ali Sabieh",
+              "Holl-Holl"
+            ]
+          },
+          {
+            "name": "Ali Adde",
+            "areas": [
+              "Ali Adde",
+              "Assamo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arta",
+        "districts": [
+          {
+            "name": "Arta",
+            "areas": [
+              "Arta",
+              "We'a"
+            ]
+          },
+          {
+            "name": "Damerjog",
+            "areas": [
+              "Damerjog",
+              "Loyada"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dikhil",
+        "districts": [
+          {
+            "name": "Dikhil",
+            "areas": [
+              "Dikhil",
+              "As Eyla"
+            ]
+          },
+          {
+            "name": "Yoboki",
+            "areas": [
+              "Yoboki",
+              "Galafi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tadjourah",
+        "districts": [
+          {
+            "name": "Tadjourah",
+            "areas": [
+              "Tadjourah",
+              "Randa"
+            ]
+          },
+          {
+            "name": "Dorra",
+            "areas": [
+              "Dorra",
+              "Balho"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Obock",
+        "districts": [
+          {
+            "name": "Obock",
+            "areas": [
+              "Obock",
+              "Khor Angar"
+            ]
+          },
+          {
+            "name": "Alaili Dadda",
+            "areas": [
+              "Alaili Dadda",
+              "Medeho"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and the prime minister, appointed by the president, leads the government of a dominant-party system.",
+  "executive": "President Ismaïl Omar Guelleh is head of state and Prime Minister Abdoulkader Kamil Mohamed, in office since 1 April 2013, leads the government. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Djibouti services under President Ismaïl Omar Guelleh and Prime Minister Abdoulkader Kamil Mohamed: Santé, Éducation nationale, the port and ONEAD, across Djibouti-ville and five regions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Abdoulkader_Kamil_Mohamed",
+    "https://www.presidence.dj/"
+  ],
+  "ministries": [
+    {
+      "slug": "justice",
+      "name": "Ministère de la Justice (Justice)",
+      "description": "Ministère de la Justice (Justice) is the desk residents of République de Djibouti use for Casier judiciaire, Certificat de nationalité, and Acte du greffe. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is a live service of Ministère de la Justice (Justice). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificat de nationalité",
+          "description": "Certificat de nationalité is a live service of Ministère de la Justice (Justice). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Acte du greffe",
+          "description": "Acte du greffe is a live service of Ministère de la Justice (Justice). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Casier judiciaire file was sent back because the name on the form does not match the civil register used by Ministère de la Justice (Justice).",
+        "The receipt for Certificat de nationalité is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Acte du greffe without travelling twice."
+      ],
+      "documentTips": [
+        "For Casier judiciaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Certificat de nationalité, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Casier judiciaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Justice (Justice). Ask whether Casier judiciaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Casier judiciaire with the name and date already held for Certificat de nationalité."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Acte du greffe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "affaires-etrangeres",
+      "name": "Ministère des Affaires étrangères (Foreign Affairs)",
+      "description": "Ministère des Affaires étrangères (Foreign Affairs) is the desk residents of République de Djibouti use for Passeport djiboutien, Légalisation, and Carte consulaire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Passeport djiboutien",
+          "description": "Passeport djiboutien is a live service of Ministère des Affaires étrangères (Foreign Affairs). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is a live service of Ministère des Affaires étrangères (Foreign Affairs). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte consulaire",
+          "description": "Carte consulaire is a live service of Ministère des Affaires étrangères (Foreign Affairs). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Passeport djiboutien file was sent back because the name on the form does not match the civil register used by Ministère des Affaires étrangères (Foreign Affairs).",
+        "The receipt for Légalisation is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Carte consulaire without travelling twice."
+      ],
+      "documentTips": [
+        "For Passeport djiboutien, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Légalisation, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passeport djiboutien",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Affaires étrangères (Foreign Affairs). Ask whether Passeport djiboutien is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Passeport djiboutien with the name and date already held for Légalisation."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Carte consulaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finances",
+      "name": "Ministère de l'Économie et des Finances (Economy and Finance)",
+      "description": "Ministère de l'Économie et des Finances (Economy and Finance) is the desk residents of République de Djibouti use for Numéro d'identification fiscale, Déclaration de patente, and Quitus fiscal. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Numéro d'identification fiscale",
+          "description": "Numéro d'identification fiscale is a live service of Ministère de l'Économie et des Finances (Economy and Finance). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Déclaration de patente",
+          "description": "Déclaration de patente is a live service of Ministère de l'Économie et des Finances (Economy and Finance). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Quitus fiscal",
+          "description": "Quitus fiscal is a live service of Ministère de l'Économie et des Finances (Economy and Finance). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Numéro d'identification fiscale file was sent back because the name on the form does not match the civil register used by Ministère de l'Économie et des Finances (Economy and Finance).",
+        "The receipt for Déclaration de patente is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Quitus fiscal without travelling twice."
+      ],
+      "documentTips": [
+        "For Numéro d'identification fiscale, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Déclaration de patente, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Numéro d'identification fiscale",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Économie et des Finances (Economy and Finance). Ask whether Numéro d'identification fiscale is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Numéro d'identification fiscale with the name and date already held for Déclaration de patente."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Quitus fiscal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministère de l'Éducation nationale et de la Formation professionnelle (National Education)",
+      "description": "Ministère de l'Éducation nationale et de la Formation professionnelle (National Education) is the desk residents of République de Djibouti use for Inscription scolaire, Examen du baccalauréat, and Diplôme de formation professionnelle. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Inscription scolaire",
+          "description": "Inscription scolaire is a live service of Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Examen du baccalauréat",
+          "description": "Examen du baccalauréat is a live service of Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Diplôme de formation professionnelle",
+          "description": "Diplôme de formation professionnelle is a live service of Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Inscription scolaire file was sent back because the name on the form does not match the civil register used by Ministère de l'Éducation nationale et de la Formation professionnelle (National Education).",
+        "The receipt for Examen du baccalauréat is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Diplôme de formation professionnelle without travelling twice."
+      ],
+      "documentTips": [
+        "For Inscription scolaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Examen du baccalauréat, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription scolaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). Ask whether Inscription scolaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Inscription scolaire with the name and date already held for Examen du baccalauréat."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Diplôme de formation professionnelle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sante",
+      "name": "Ministère de la Santé (Health)",
+      "description": "Ministère de la Santé (Health) is the desk residents of République de Djibouti use for Carnet de santé, Vaccination PEV, and Fiche de l'hôpital général Peltier. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Carnet de santé",
+          "description": "Carnet de santé is a live service of Ministère de la Santé (Health). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vaccination PEV",
+          "description": "Vaccination PEV is a live service of Ministère de la Santé (Health). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fiche de l'hôpital général Peltier",
+          "description": "Fiche de l'hôpital général Peltier is a live service of Ministère de la Santé (Health). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carnet de santé file was sent back because the name on the form does not match the civil register used by Ministère de la Santé (Health).",
+        "The receipt for Vaccination PEV is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Fiche de l'hôpital général Peltier without travelling twice."
+      ],
+      "documentTips": [
+        "For Carnet de santé, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vaccination PEV, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carnet de santé",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Santé (Health). Ask whether Carnet de santé is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carnet de santé with the name and date already held for Vaccination PEV."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Fiche de l'hôpital général Peltier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interieur",
+      "name": "Ministère de l'Intérieur (Interior)",
+      "description": "Ministère de l'Intérieur (Interior) is the desk residents of République de Djibouti use for Carte d'identité, Attestation de résidence, and Autorisation de rassemblement. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Carte d'identité",
+          "description": "Carte d'identité is a live service of Ministère de l'Intérieur (Interior). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Attestation de résidence",
+          "description": "Attestation de résidence is a live service of Ministère de l'Intérieur (Interior). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation de rassemblement",
+          "description": "Autorisation de rassemblement is a live service of Ministère de l'Intérieur (Interior). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte d'identité file was sent back because the name on the form does not match the civil register used by Ministère de l'Intérieur (Interior).",
+        "The receipt for Attestation de résidence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorisation de rassemblement without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte d'identité, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Attestation de résidence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte d'identité",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Intérieur (Interior). Ask whether Carte d'identité is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte d'identité with the name and date already held for Attestation de résidence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorisation de rassemblement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defense",
+      "name": "Ministère de la Défense (Defence)",
+      "description": "Ministère de la Défense (Defence) is the desk residents of République de Djibouti use for Recensement militaire, Carte de réserviste, and Autorisation de zone militaire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Recensement militaire",
+          "description": "Recensement militaire is a live service of Ministère de la Défense (Defence). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte de réserviste",
+          "description": "Carte de réserviste is a live service of Ministère de la Défense (Defence). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation de zone militaire",
+          "description": "Autorisation de zone militaire is a live service of Ministère de la Défense (Defence). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Recensement militaire file was sent back because the name on the form does not match the civil register used by Ministère de la Défense (Defence).",
+        "The receipt for Carte de réserviste is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorisation de zone militaire without travelling twice."
+      ],
+      "documentTips": [
+        "For Recensement militaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carte de réserviste, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Recensement militaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Défense (Defence). Ask whether Recensement militaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Recensement militaire with the name and date already held for Carte de réserviste."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorisation de zone militaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministère de l'Agriculture, de l'Eau, de l'Élevage et de la Pêche (Agriculture, Water, Livestock and Fisheries)",
+      "description": "Ministère de l'Agriculture, de l'Eau, de l'Élevage et de la Pêche (Agriculture, Water, Livestock and Fisheries) is the desk residents of République de Djibouti use for Licence de pêche, Carnet du cheptel, and Forage rural. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "Licence de pêche",
+          "description": "Licence de pêche is a live service of Ministère de l'Agriculture, de l'Eau, de l'Élevage et de la Pêche (Agriculture, Water, Livestock and Fisheries). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carnet du cheptel",
+          "description": "Carnet du cheptel is a live service of Ministère de l'Agriculture, de l'Eau, de l'Élevage et de la Pêche (Agriculture, Water, Livestock and Fisheries). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Forage rural",
+          "description": "Forage rural is a live service of Ministère de l'Agriculture, de l'Eau, de l'Élevage et de la Pêche (Agriculture, Water, Livestock and Fisheries). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licence de pêche file was sent back because the name on the form does not match the civil register used by Ministère de l'Agriculture, de l'Eau, de l'Élevage et de la Pêche (Agriculture, Water, Livestock and Fisheries).",
+        "The receipt for Carnet du cheptel is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Forage rural without travelling twice."
+      ],
+      "documentTips": [
+        "For Licence de pêche, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carnet du cheptel, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence de pêche",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Agriculture, de l'Eau, de l'Élevage et de la Pêche (Agriculture, Water, Livestock and Fisheries). Ask whether Licence de pêche is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licence de pêche with the name and date already held for Carnet du cheptel."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Forage rural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "equipement",
+      "name": "Ministère de l'Équipement et des Transports (Equipment and Transport)",
+      "description": "Ministère de l'Équipement et des Transports (Equipment and Transport) is the desk residents of République de Djibouti use for Licence portuaire, Permis de conduire, and Connaissement du port. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Licence portuaire",
+          "description": "Licence portuaire is a live service of Ministère de l'Équipement et des Transports (Equipment and Transport). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Permis de conduire",
+          "description": "Permis de conduire is a live service of Ministère de l'Équipement et des Transports (Equipment and Transport). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Connaissement du port",
+          "description": "Connaissement du port is a live service of Ministère de l'Équipement et des Transports (Equipment and Transport). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licence portuaire file was sent back because the name on the form does not match the civil register used by Ministère de l'Équipement et des Transports (Equipment and Transport).",
+        "The receipt for Permis de conduire is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Connaissement du port without travelling twice."
+      ],
+      "documentTips": [
+        "For Licence portuaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Permis de conduire, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence portuaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Équipement et des Transports (Equipment and Transport). Ask whether Licence portuaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licence portuaire with the name and date already held for Permis de conduire."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Connaissement du port."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energie",
+      "name": "Ministère de l'Énergie (Energy)",
+      "description": "Ministère de l'Énergie (Energy) is the desk residents of République de Djibouti use for Branchement EDD, Réclamation de facture, and Autorisation d'autoproduction. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Branchement EDD",
+          "description": "Branchement EDD is a live service of Ministère de l'Énergie (Energy). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Réclamation de facture",
+          "description": "Réclamation de facture is a live service of Ministère de l'Énergie (Energy). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation d'autoproduction",
+          "description": "Autorisation d'autoproduction is a live service of Ministère de l'Énergie (Energy). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Branchement EDD file was sent back because the name on the form does not match the civil register used by Ministère de l'Énergie (Energy).",
+        "The receipt for Réclamation de facture is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorisation d'autoproduction without travelling twice."
+      ],
+      "documentTips": [
+        "For Branchement EDD, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Réclamation de facture, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Branchement EDD",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Énergie (Energy). Ask whether Branchement EDD is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Branchement EDD with the name and date already held for Réclamation de facture."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorisation d'autoproduction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "affaires-musulmanes",
+      "name": "Ministère des Affaires musulmanes et des Biens wakfs (Muslim Affairs and Waqf)",
+      "description": "Ministère des Affaires musulmanes et des Biens wakfs (Muslim Affairs and Waqf) is the desk residents of République de Djibouti use for Acte de waqf, Autorisation de mosquée, and Calendrier religieux officiel. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Acte de waqf",
+          "description": "Acte de waqf is a live service of Ministère des Affaires musulmanes et des Biens wakfs (Muslim Affairs and Waqf). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation de mosquée",
+          "description": "Autorisation de mosquée is a live service of Ministère des Affaires musulmanes et des Biens wakfs (Muslim Affairs and Waqf). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Calendrier religieux officiel",
+          "description": "Calendrier religieux officiel is a live service of Ministère des Affaires musulmanes et des Biens wakfs (Muslim Affairs and Waqf). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Acte de waqf file was sent back because the name on the form does not match the civil register used by Ministère des Affaires musulmanes et des Biens wakfs (Muslim Affairs and Waqf).",
+        "The receipt for Autorisation de mosquée is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Calendrier religieux officiel without travelling twice."
+      ],
+      "documentTips": [
+        "For Acte de waqf, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Autorisation de mosquée, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Acte de waqf",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Affaires musulmanes et des Biens wakfs (Muslim Affairs and Waqf). Ask whether Acte de waqf is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Acte de waqf with the name and date already held for Autorisation de mosquée."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Calendrier religieux officiel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "travail",
+      "name": "Ministère du Travail (Labour)",
+      "description": "Ministère du Travail (Labour) is the desk residents of République de Djibouti use for Déclaration CNSS, Contrat de travail, and Procès-verbal d'inspection. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Déclaration CNSS",
+          "description": "Déclaration CNSS is a live service of Ministère du Travail (Labour). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Contrat de travail",
+          "description": "Contrat de travail is a live service of Ministère du Travail (Labour). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Procès-verbal d'inspection",
+          "description": "Procès-verbal d'inspection is a live service of Ministère du Travail (Labour). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Déclaration CNSS file was sent back because the name on the form does not match the civil register used by Ministère du Travail (Labour).",
+        "The receipt for Contrat de travail is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Procès-verbal d'inspection without travelling twice."
+      ],
+      "documentTips": [
+        "For Déclaration CNSS, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Contrat de travail, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration CNSS",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Travail (Labour). Ask whether Déclaration CNSS is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Déclaration CNSS with the name and date already held for Contrat de travail."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Procès-verbal d'inspection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "communication",
+      "name": "Ministère de la Communication et des Postes (Communication and Posts)",
+      "description": "Ministère de la Communication et des Postes (Communication and Posts) is the desk residents of République de Djibouti use for Licence de télécommunication, Carte SIM enregistrée, and Boîte postale. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "Licence de télécommunication",
+          "description": "Licence de télécommunication is a live service of Ministère de la Communication et des Postes (Communication and Posts). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte SIM enregistrée",
+          "description": "Carte SIM enregistrée is a live service of Ministère de la Communication et des Postes (Communication and Posts). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Boîte postale",
+          "description": "Boîte postale is a live service of Ministère de la Communication et des Postes (Communication and Posts). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licence de télécommunication file was sent back because the name on the form does not match the civil register used by Ministère de la Communication et des Postes (Communication and Posts).",
+        "The receipt for Carte SIM enregistrée is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Boîte postale without travelling twice."
+      ],
+      "documentTips": [
+        "For Licence de télécommunication, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carte SIM enregistrée, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence de télécommunication",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Communication et des Postes (Communication and Posts). Ask whether Licence de télécommunication is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licence de télécommunication with the name and date already held for Carte SIM enregistrée."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Boîte postale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "femme",
+      "name": "Ministère de la Femme et de la Famille (Women and Family)",
+      "description": "Ministère de la Femme et de la Famille (Women and Family) is the desk residents of République de Djibouti use for Acte de mariage, Signalement de violence, and Allocation familiale. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Acte de mariage",
+          "description": "Acte de mariage is a live service of Ministère de la Femme et de la Famille (Women and Family). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Signalement de violence",
+          "description": "Signalement de violence is a live service of Ministère de la Femme et de la Famille (Women and Family). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Allocation familiale",
+          "description": "Allocation familiale is a live service of Ministère de la Femme et de la Famille (Women and Family). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Acte de mariage file was sent back because the name on the form does not match the civil register used by Ministère de la Femme et de la Famille (Women and Family).",
+        "The receipt for Signalement de violence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Allocation familiale without travelling twice."
+      ],
+      "documentTips": [
+        "For Acte de mariage, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Signalement de violence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Acte de mariage",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Femme et de la Famille (Women and Family). Ask whether Acte de mariage is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Acte de mariage with the name and date already held for Signalement de violence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Allocation familiale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "habitat",
+      "name": "Ministère de la Ville et de l'Habitat (City and Housing)",
+      "description": "Ministère de la Ville et de l'Habitat (City and Housing) is the desk residents of République de Djibouti use for Permis de construire, Lotissement, and Demande de logement social. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Permis de construire",
+          "description": "Permis de construire is a live service of Ministère de la Ville et de l'Habitat (City and Housing). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lotissement",
+          "description": "Lotissement is a live service of Ministère de la Ville et de l'Habitat (City and Housing). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Demande de logement social",
+          "description": "Demande de logement social is a live service of Ministère de la Ville et de l'Habitat (City and Housing). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permis de construire file was sent back because the name on the form does not match the civil register used by Ministère de la Ville et de l'Habitat (City and Housing).",
+        "The receipt for Lotissement is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Demande de logement social without travelling twice."
+      ],
+      "documentTips": [
+        "For Permis de construire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lotissement, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de construire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Ville et de l'Habitat (City and Housing). Ask whether Permis de construire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permis de construire with the name and date already held for Lotissement."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Demande de logement social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "enseignement-superieur",
+      "name": "Ministère de l'Enseignement supérieur et de la Recherche (Higher Education)",
+      "description": "Ministère de l'Enseignement supérieur et de la Recherche (Higher Education) is the desk residents of République de Djibouti use for Inscription à l'Université de Djibouti, Bourse, and Homologation de diplôme. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Inscription à l'Université de Djibouti",
+          "description": "Inscription à l'Université de Djibouti is a live service of Ministère de l'Enseignement supérieur et de la Recherche (Higher Education). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bourse",
+          "description": "Bourse is a live service of Ministère de l'Enseignement supérieur et de la Recherche (Higher Education). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Homologation de diplôme",
+          "description": "Homologation de diplôme is a live service of Ministère de l'Enseignement supérieur et de la Recherche (Higher Education). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Inscription à l'Université de Djibouti file was sent back because the name on the form does not match the civil register used by Ministère de l'Enseignement supérieur et de la Recherche (Higher Education).",
+        "The receipt for Bourse is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Homologation de diplôme without travelling twice."
+      ],
+      "documentTips": [
+        "For Inscription à l'Université de Djibouti, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Bourse, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription à l'Université de Djibouti",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Enseignement supérieur et de la Recherche (Higher Education). Ask whether Inscription à l'Université de Djibouti is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Inscription à l'Université de Djibouti with the name and date already held for Bourse."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Homologation de diplôme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environnement",
+      "name": "Ministère de l'Environnement (Environment)",
+      "description": "Ministère de l'Environnement (Environment) is the desk residents of République de Djibouti use for Étude d'impact, Permis environnemental, and Aire protégée. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Étude d'impact",
+          "description": "Étude d'impact is a live service of Ministère de l'Environnement (Environment). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Permis environnemental",
+          "description": "Permis environnemental is a live service of Ministère de l'Environnement (Environment). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aire protégée",
+          "description": "Aire protégée is a live service of Ministère de l'Environnement (Environment). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Étude d'impact file was sent back because the name on the form does not match the civil register used by Ministère de l'Environnement (Environment).",
+        "The receipt for Permis environnemental is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Aire protégée without travelling twice."
+      ],
+      "documentTips": [
+        "For Étude d'impact, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Permis environnemental, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Étude d'impact",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Environnement (Environment). Ask whether Étude d'impact is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Étude d'impact with the name and date already held for Permis environnemental."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Aire protégée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "budget",
+      "name": "Ministère du Budget (Budget)",
+      "description": "Ministère du Budget (Budget) is the desk residents of République de Djibouti use for Visa budgétaire, Ordonnancement, and Engagement de crédit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Receipt",
+      "services": [
+        {
+          "name": "Visa budgétaire",
+          "description": "Visa budgétaire is a live service of Ministère du Budget (Budget). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ordonnancement",
+          "description": "Ordonnancement is a live service of Ministère du Budget (Budget). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Engagement de crédit",
+          "description": "Engagement de crédit is a live service of Ministère du Budget (Budget). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Visa budgétaire file was sent back because the name on the form does not match the civil register used by Ministère du Budget (Budget).",
+        "The receipt for Ordonnancement is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Engagement de crédit without travelling twice."
+      ],
+      "documentTips": [
+        "For Visa budgétaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ordonnancement, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Visa budgétaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Budget (Budget). Ask whether Visa budgétaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Visa budgétaire with the name and date already held for Ordonnancement."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Engagement de crédit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commerce",
+      "name": "Ministère du Commerce et du Tourisme (Trade and Tourism)",
+      "description": "Ministère du Commerce et du Tourisme (Trade and Tourism) is the desk residents of République de Djibouti use for Registre du commerce, Licence d'importation, and Classement d'hôtel. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Registre du commerce",
+          "description": "Registre du commerce is a live service of Ministère du Commerce et du Tourisme (Trade and Tourism). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licence d'importation",
+          "description": "Licence d'importation is a live service of Ministère du Commerce et du Tourisme (Trade and Tourism). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Classement d'hôtel",
+          "description": "Classement d'hôtel is a live service of Ministère du Commerce et du Tourisme (Trade and Tourism). The counter in République de Djibouti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registre du commerce file was sent back because the name on the form does not match the civil register used by Ministère du Commerce et du Tourisme (Trade and Tourism).",
+        "The receipt for Licence d'importation is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Classement d'hôtel without travelling twice."
+      ],
+      "documentTips": [
+        "For Registre du commerce, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licence d'importation, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registre du commerce",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Commerce et du Tourisme (Trade and Tourism). Ask whether Registre du commerce is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registre du commerce with the name and date already held for Licence d'importation."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Classement d'hôtel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
